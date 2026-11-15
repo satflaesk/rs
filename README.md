@@ -1,5 +1,49 @@
 | Resource | Completed&nbsp;On |
 | :--- | :---: |
+| [RustConf 2026: Unsafe Rust](https://youtu.be/bTAEymCp7Ts?si=p_kM-LriPXca6gEv) | 2026-11-15 |
+| [RustConf 2026: Rust, In Sickness and In Health](https://youtu.be/3kbPyuAtk7g?si=JYWBbuwzmRvkC9Ch) | 2026-11-14 |
+| [Building Fine-Grained Version Control for Agents With Rust and Durable Objects](https://delta.dev/blog/fine-grained-version-control-for-agents) | 2026-11-13 |
+| [Maintainer Spotlight: Anthony Bolden (@Walnut356)](https://blog.rust-lang.org/inside-rust/2026/11/02/maintainer-spotlight-anthony-bolden-walnut356/) | 2026-11-12 |
+| [Everything You Need to Know to Secure Your Rust Projects Against the Wave of Cyberattacks](https://kerkour.com/secure-rust-projects) | 2026-11-11 |
+| [It's the Memory Latency, Stupid](https://pivotlake.io/blog/its-the-memory-latency-stupid/) | 2026-11-10 |
+| [Thinking in Traits](https://corrode.dev/blog/thinking-in-traits/) | 2026-11-09 |
+| [The Missing Future State](https://blog.yoshuawuyts.com/the-future-trait-has-a-missing-state) | 2026-11-08 |
+| [How to Speed Up the Rust Compiler in November 2026](https://nnethercote.github.io/2026/11/04/how-to-speed-up-the-rust-compiler-in-november-2026.html) | 2026-11-07 |
+| [Finding Panics With Call Graph Analyzer](https://tweedegolf.nl/en/blog/242/finding-panics-with-call-graph-analyzer/) | 2026-11-06 |
+| [The Heat Is On: Handling Units in Rust](https://bitfieldconsulting.com/posts/heat-is-on) | 2026-11-04 |
+| [Guidelines for Panics in Kernel Code](https://lwn.net/Articles/1100873/) | 2026-11-03 |
+| [Rust Features in the Future](https://lwn.net/Articles/1099606/) | 2026-11-02 |
+| [What Stable Rust Stands On](https://kivooeo.github.io/blog/what-stable-rust-stands-on/) | 2026-11-01 |
+| [Safe Self-Referential Data Structures in Kernel Rust](https://lwn.net/Articles/1099224/) | 2026-10-31 |
+| [Why Lean Is Faster Than Rust](https://kim-em.github.io/blog/2026-7-24-why-lean-is-faster-than-rust/) | 2026-10-31 |
+| [Encoding TCP in Rust's Type System, Part 1: A Sequence Number Is Not a `u32`](https://noahkawaguchi.com/blog/typenet-post-1/) | 2026-10-31 |
+| [Cross-Crate Forward Declarations in Rust](https://lwn.net/Articles/1099596/) | 2026-10-30 |
+| [2026 Is an Exciting Year for the Rust Compiler (And Me)](https://yoyo-code.com/2026-is-exciting-year-for-rust-compiler-and-me/) | 2026-10-29 |
+| [What Agents Mean for Rust (And Vice Versa)](https://smallcultfollowing.com/babysteps/blog/2026/10/14/agentic-dev-and-rust/) | 2026-10-28 |
+| [Introducing tsrs: A port of TypeScript to Rust](https://blog.cloudflare.com/typescript-rust-port/) | 2026-10-27 |
+| [Owning C Types From Rust Code](https://lwn.net/Articles/1099015/) | 2026-10-26 |
+| [Analyzing Rust Programs With Charon](https://lwn.net/Articles/1097198/) | 2026-10-26 |
+| [An Update on Rust's Project Goals](https://lwn.net/Articles/1098617/) | 2026-10-25 |
+| [Why "Externalized" Proofs of Cyclic Trait Implementations Do Not Work](https://smallcultfollowing.com/babysteps/blog/2026/10/10/modular-vs-external-proofs/) | 2026-10-24 |
+| [All Code Will Converge on Rust](https://mainmatter.com/blog/2026/10/08/all-code-will-converge-on-rust/) | 2026-10-23 |
+| [Infrastructure Team 2026 Q3 Recap and Q4 Plan](https://blog.rust-lang.org/inside-rust/2026/10/12/infrastructure-team-q3-recap-and-q4-plan/) | 2026-10-22 |
+| [`trybuild` Documentation](https://docs.rs/trybuild/latest/trybuild/index.html) | 2026-10-21 |
+| [Rust Declarative Macros: A Simple and Practical Introduction](https://sigseis.dev/articles/2026/10/06) | 2026-10-21 |
+| [Compiling the Kernel With `gccrs`](https://lwn.net/Articles/1095553/) | 2026-10-19 |
+| [The Missing Piece in Rust Error Handling](https://mcmah309.github.io/posts/the-missing-piece-in-rust-error-handling/) | 2026-10-19 |
+| [The `cargo-msrv` Book](https://gribnau.dev/cargo-msrv/index.html) | 2026-10-18 |
+| [Beyond the `&`](https://lwn.net/Articles/1096028/) | 2026-10-18 |
+| [Rust Release Changelog — 1.99.0](https://youtu.be/SLV9AJxnb1U?si=NJ5cQJHO2hcRv4os) | 2026-10-17 |
+| [Python Language Summit 2026: Rust for CPython](https://blog.python.org/2026/09/language-summit-2026-rust-for-cpython/) | 2026-10-16 |
+| [Generic `const` Arguments and You](https://blog.rust-lang.org/inside-rust/2026/10/02/generic-const-args-and-you/) | 2026-10-16 |
+| [Announcing Rust 1.99.0](https://blog.rust-lang.org/2026/10/01/Rust-1.99.0/) | 2026-10-14 |
+| [Pinning for `Arc` Downcasting in Rust](https://wolfgirl.dev/blog/2026-09-29-pining-for-arc-downcasting-in-rust/) | 2026-10-13 |
+| [Deser: Rethinking Rust Serialization](https://lucumr.pocoo.org/2026/9/29/deser/) | 2026-10-12 |
+| [Making the Tokio Scheduler 10x Faster](https://tokio.rs/blog/2019-10-scheduler) | 2026-10-11 |
+| [How to Speed Up the Rust Compiler in September 2026](https://nnethercote.github.io/2026/09/30/how-to-speed-up-the-rust-compiler-in-september-2026.html) | 2026-10-09 |
+| [Green Threads From Scratch](https://dzania.github.io/green-threads-from-scratch/) | 2026-10-08 |
+| [A Type Stronger Than the Sum of Its Components](https://www.schneems.com/2026/09/24/a-type-stronger-than-the-sum-of-its-components/) | 2026-10-06 |
+| [Rust in the Kernel? What About Rust Without the Kernel!](https://kerkour.com/rust-kernel) | 2026-10-05 |
 | [Native Support for Rust on the GPU](https://lwn.net/SubscriberLink/1095731/a5ecc9da2388b8ec/) | 2026-10-04 |
 | [We Have Named Arguments at Home](https://corrode.dev/blog/named-arguments-at-home/) | 2026-10-03 |
 | [Rusty Thoughts on "Parse, Don't Validate"](https://eli.thegreenplace.net/2026/rusty-thoughts-on-parse-dont-validate/) | 2026-10-02 |
@@ -670,9 +714,9 @@
 | [Aim for Immutability in Rust](https://corrode.dev/blog/immutability/) | 2024-08-09 |
 | [Taking String Arguments in Rust](http://xion.io/post/code/rust-string-args.html) | 2024-08-09 |
 | [FOSDEM 2018: Idiomatic Rust](https://www.youtube.com/watch?v=P2mooqNMxMs) | 2024-08-08 |
-| [100 Exercises to Learn Rust](https://rust-exercises.com/100-exercises/) | 2024-08-07 |
 | [Async: What Is Blocking?](https://ryhl.io/blog/async-what-is-blocking/) | 2024-08-06 |
-| [Lifetime Kata](https://tfpk.github.io/lifetimekata/index.html) | 2024-07-15 |
-| [Rustlings](https://github.com/rust-lang/rustlings/) | 2024-06-29 |
-| [Rust by Example](https://doc.rust-lang.org/rust-by-example/index.html) | 2024-06-13 |
-| [The Rust Programming Language](https://doc.rust-lang.org/book/) | 2022-08-19 |
+| [100 Exercises to Learn Rust](https://rust-exercises.com/100-exercises/) | 2024-08 |
+| [Lifetime Kata](https://tfpk.github.io/lifetimekata/index.html) | 2024-07 |
+| [Rustlings](https://github.com/rust-lang/rustlings/) | 2024-06 |
+| [Rust by Example](https://doc.rust-lang.org/rust-by-example/index.html) | 2024-06 |
+| [The Rust Programming Language](https://doc.rust-lang.org/book/) | 2022-08 |
