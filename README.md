@@ -1,7 +1,30 @@
 | Resource | Completed&nbsp;On |
 | :--- | :---: |
+| [The SemVer Trick Is Not Backwards Compatible If You Wait](https://sgued.fr/blog/semver-trick-wait/) | 2026-12-06 |
+| [semver-trick](https://github.com/dtolnay/semver-trick) | 2026-12-06 |
+| [Abolish Lock Poisoning](https://lucumr.pocoo.org/2026/11/25/poisoning/) | 2026-12-05 |
+| [Advice for the Next 100 Rust GUIs](https://linebender.org/blog/next-100-guis/) | 2026-12-04 |
+| [Optimizing rustc's Next Trait Solver](https://donsz.nl/blog/optimizing-rustcs-next-trait-solver) | 2026-12-04 |
+| [Needles, Haystacks, and Numbers Between 0 and 1](https://rustfoundation.org/media/needles-haystacks-and-numbers-between-0-and-1/) | 2026-12-03 |
+| [Announcing Rust 1.100.0](https://blog.rust-lang.org/2026/11/12/Rust-1.100.0/) | 2026-12-03 |
+| [Most Rust Projects Don't Bundle CA Roots](https://blog.legoktm.com/2026/11/15/most-rust-projects-dont-bundle-ca-roots.html) | 2026-12-02 |
+| [Rust in Peace](https://calif.io/research/rust-in-peace) | 2026-12-02 |
+| [Foreign Function Interface (FFI) in Rust, Part 1: Unsafe Foundations](https://tasarma.github.io/posts/ffi-part1/) | 2026-12-01 |
+| [Encoding TCP in Rust's Type System, Part 2: Placeholder Values Are Not Our Friends](https://noahkawaguchi.com/blog/typenet-post-2/) | 2026-11-30 |
+| [Jiff: A Datetime Library for Rust](https://burntsushi.net/jiff/) | 2026-11-29 |
+| [How to Bypass Rust's Orphan Rule](https://edvong.com/bypass-orphan-rule/) | 2026-11-28 |
+| [Mutex Poisoning Is Not for Everyone](https://bertptrs.nl/2026/11/16/mutex-poisoning-is-not-for-everyone.html) | 2026-11-27 |
+| [How Rust Changed Me as a Developer](https://blog.startifact.com/posts/how-rust-changed-me/) | 2026-11-26 |
+| [Enabling the Parallel Frontend on Nightly](https://blog.rust-lang.org/2026/11/16/enabling-parallel-frontend-on-nightly/) | 2026-11-25 |
+| [A Critique of GPUI](https://blog.zortax.de/posts/a-critique-of-gpui) | 2026-11-24 |
+| [Bringing Rust Into Ubuntu at Scale: Interview With Jon Seager](https://serokell.io/blog/ubuntu-rust-coreutils-jon-seager) | 2026-11-23 |
+| [Tokio, Channels and Poisoned Locks](https://www.reymom.xyz/blog/rust/2026-11-06-tokio-channels-and-poisoned-locks) | 2026-11-22 |
+| [Rust Benchmarking: How to Detect Performance Regressions in CI](https://hotpath.rs/blog/rust-performance-benchmarking) | 2026-11-21 |
+| [Rust Declarative Macros: Organization, Scoping, and Common Use-Cases](https://sigseis.dev/articles/2026/11/10) | 2026-11-20 |
+| [Memory Safety Bugs in Rust's Standard Library](https://microsoft.github.io/forge-lab/posts/rust-std-memory-safety/) | 2026-11-18 |
+| [Pointer Provenance in Rust vs. C++](https://sofiabelen.github.io/projects/pointer-provenance-in-rust-vs-cpp/) | 2026-11-16 |
 | [RustConf 2026: Unsafe Rust](https://youtu.be/bTAEymCp7Ts?si=p_kM-LriPXca6gEv) | 2026-11-15 |
-| [RustConf 2026: Rust, In Sickness and In Health](https://youtu.be/3kbPyuAtk7g?si=JYWBbuwzmRvkC9Ch) | 2026-11-14 |
+| [RustConf 2026: Rust, in Sickness and in Health](https://youtu.be/3kbPyuAtk7g?si=JYWBbuwzmRvkC9Ch) | 2026-11-14 |
 | [Building Fine-Grained Version Control for Agents With Rust and Durable Objects](https://delta.dev/blog/fine-grained-version-control-for-agents) | 2026-11-13 |
 | [Maintainer Spotlight: Anthony Bolden (@Walnut356)](https://blog.rust-lang.org/inside-rust/2026/11/02/maintainer-spotlight-anthony-bolden-walnut356/) | 2026-11-12 |
 | [Everything You Need to Know to Secure Your Rust Projects Against the Wave of Cyberattacks](https://kerkour.com/secure-rust-projects) | 2026-11-11 |
@@ -360,7 +383,7 @@
 | [The Expression Problem and Rust](https://purplesyringa.moe/blog/the-expression-problem-and-rust/) | 2025-10-06 |
 | [Introducing Rust to the Automotive Stack: A Conversation With Julius Gustavsson of Volvo Cars](https://filtra.io/rust/interviews/volvo-sep-25) | 2025-10-05 |
 | [From Rust to Reality: The Hidden Journey of `fetch_max`](https://questdb.com/blog/rust-fetch-max-compiler-journey/) | 2025-10-04 |
-| [Rust Unit Testing: Built-In Tools](https://jorgeortiz.dev/posts/rust_unit_testing_tools_builtin/) | 2025-10-03 |
+| [Rust Unit Testing: Built-in Tools](https://jorgeortiz.dev/posts/rust_unit_testing_tools_builtin/) | 2025-10-03 |
 | [Canceling Asynchronous Rust](https://lwn.net/Articles/1036924/) | 2025-10-02 |
 | [Comparing Rust to Carbon](https://lwn.net/Articles/1036912/) | 2025-10-01 |
 | [A More Stable Rust Ecosystem](https://ranger-ross.github.io/blog/more-stable-ecosystem/) | 2025-10-01 |
