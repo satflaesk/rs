@@ -1,5 +1,33 @@
 | Resource | Completed&nbsp;On |
 | :--- | :---: |
+| [Beating Optimized CUDA by 18% With Ordinary Rust](https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/) | 2026-12-30 |
+| [How to Speed Up the Rust Compiler in December 2026](https://nnethercote.github.io/2026/12/22/how-to-speed-up-the-rust-compiler-in-december-2026.html) | 2026-12-30 |
+| [2027 Will Be a Pivotal Year for Rust](https://smallcultfollowing.com/babysteps/blog/2026/12/21/reflecting-on-2026/) | 2026-12-29 |
+| [Rust Tokio Mutex vs. std Mutex: It's Not About Performance](https://pdiffley.dev/blog/rust_tokio_vs_std_mutex/) | 2026-12-28 |
+| [GPUI Has Its Own Repository](https://zed.dev/blog/gpui-own-repository) | 2026-12-27 |
+| [The Review Work Behind AI Contributions to Open Source: Rust's LLM Policy](https://blog.jetbrains.com/rust/2026/12/09/rust-llm-policy/) | 2026-12-27 |
+| [Expanding Procedural Macros Without Executing Them](https://rust-glancer.github.io/blog/expanding-proc-macros-without-executing-them/) | 2026-12-26 |
+| [Cargo Dependency Cooldowns in Rust 1.100: Setup Guide](https://thorsten-hans.com/cargo-dependency-cooldowns-in-rust-1-100/) | 2026-12-25 |
+| [Rust Needs to Decentralize](https://jyn.dev/rust-needs-to-decentralize/) | 2026-12-25 |
+| [If It Ain't Broke, Rewrite It in Rust](https://www.linkedin.com/pulse/aint-broke-rewrite-rust-rohit-mugalya-a-r-bf2af) | 2026-12-25 |
+| [If You Use Tokio, You Should Override the Default Allocator](https://dial9-rs.github.io/blog/allocator-contention-in-a-tokio-service/) | 2026-12-24 |
+| [Embedded Rust From Scratch](https://rodrigodd.github.io/2026/12/05/rust-embedded-from-scratch.html) | 2026-12-23 |
+| [Fork Off: Fixing an Old Tarpaulin Bug](https://xd009642.github.io/2026/12/07/fork-off-fixing-an-old-tarpaulin-bug/) | 2026-12-21 |
+| [Why Are You Making Me Use Traits?](https://hemomorphic.alexblood.net/posts/why-are-you-making-me-use-traits/) | 2026-12-19 |
+| [Don't Chop Your Bits Off With Rust](https://bitfieldconsulting.com/posts/chop-bits-off) | 2026-12-19 |
+| [Writing Unsafe Rust](https://andygauge.github.io/2026/12/07/writing-unsafe-rust.html) | 2026-12-19 |
+| [Handling Business Errors in Rust](https://blog.dolczyk.rocks/blogs/handling-business-errors-in-rust/) | 2026-12-18 |
+| [Rust in Production: From Embedded Systems to the Cloud](https://kerkour.com/rust-in-production-2026) | 2026-12-17 |
+| [Rust, Post-Quantum Cryptography, and You](https://rustfoundation.org/media/rust-post-quantum-cryptography-and-you/) | 2026-12-16 |
+| [Implementing 128-bit Atomics in Cranelift](https://trifectatech.org/blog/implementing-128-bit-atomics-in-cranelift/) | 2026-12-15 |
+| [Where Your Stack Lives Can Move a Benchmark by 50%](https://heikoseeberger.de/2026-12-01-stack-position/) | 2026-12-14 |
+| [Migrating Our Messages API to Rust](https://www.anthropic.com/research/migrating-api-to-rust) | 2026-12-13 |
+| [Astral With Charlie Marsh](https://corrode.dev/podcast/s04e03-astral/) | 2026-12-12 |
+| [How to Eliminate `use xxx::prelude::*`](https://edvong.com/eliminate-prelude-imports/) | 2026-12-11 |
+| [1.1.1.1 Is a Palindrome](https://cachebag.sh/journal/palindrome/) | 2026-12-10 |
+| [The State of Allocators in 2026 — Finally Stabilized!](https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/) | 2026-12-10 |
+| [How to Stop Generic Type Explosion in Rust](https://edvong.com/stop-generic-type-explosion/) | 2026-12-08 |
+| [Compile Time Improvements for `derive(Debug)`](https://yoyo-code.com/derive-debug-compile-time-improvements/) | 2026-12-07 |
 | [The SemVer Trick Is Not Backwards Compatible If You Wait](https://sgued.fr/blog/semver-trick-wait/) | 2026-12-06 |
 | [semver-trick](https://github.com/dtolnay/semver-trick) | 2026-12-06 |
 | [Abolish Lock Poisoning](https://lucumr.pocoo.org/2026/11/25/poisoning/) | 2026-12-05 |
